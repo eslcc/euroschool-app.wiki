@@ -70,3 +70,7 @@ Fields:
 * `color`: The display color.
 * `textColor`: The text color. Seems to always be `"#000"`.
 **NOTE**: Only the `entry_type == 'Course'` fields are documented. Others ***TODO***.
+
+## Graded exercises
+
+***TODO***
