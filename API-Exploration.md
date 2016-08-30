@@ -25,11 +25,13 @@ GET `/content/common/account_edit.php`. The response is HTML (*bleurgh*) that ne
 ## Schedule
 
 POST `/data/common_handler.php?action=Contact::AJAX_U_GetSchedule`.
+
 Parameters:
-`inc_appointment`: No idea what it changes. Keep as `true`, just in case.
-`user_id`: Doesn't change anything, can be omitted.
-`start`: The UNIX timestamp of the start of the period of timetable entries to be returned.
-`end`: The UNIX timestamp of the end of the period of timetable entries to be returned.
+
+* `inc_appointment`: No idea what it changes. Keep as `true`, just in case.
+* `user_id`: Doesn't change anything, can be omitted.
+* `start`: The UNIX timestamp of the start of the period of timetable entries to be returned.
+* `end`: The UNIX timestamp of the end of the period of timetable entries to be returned.
 
 The response is JSON in the format
 ```js
