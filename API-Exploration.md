@@ -19,3 +19,54 @@ GET `/content/common/account_edit.php`. The response is HTML (*bleurgh*) that ne
 * Email: selector `#password_form > table > tbody > tr:nth-child(2) > td:nth-child(2)`
 * User ID: selector `#password_form > table > tbody > tr:nth-child(3) > td:nth-child(2)`
 * Group membership: ***TODO***
+
+## Schedule
+
+POST `/data/common_handler.php?action=Contact::AJAX_U_GetSchedule`.
+Parameters:
+`inc_appointment`: No idea what it changes. Keep as `true`, just in case.
+`user_id`: Doesn't change anything, can be omitted.
+`start`: The UNIX timestamp of the start of the period of timetable entries to be returned.
+`end`: The UNIX timestamp of the end of the period of timetable entries to be returned.
+
+The response is JSON in the format
+```js
+[
+  {
+    "entry_type": "Course",
+    "id": "118420",
+    "title": "S5L2-ENC",
+    "sql_date": "2016-09-12 ",
+    "start": "2016-09-12T08:45:00Z",
+    "end": "2016-09-12T09:30:00Z",
+    "param_1": "SA014N",
+    "param_2": "Period 1          -",
+    "allDay": false,
+    "teacher_name_list": "REDACTED",
+    "room_id": "3",
+    "course_diary_id": "0",
+    "period_id": "1",
+    "color": "#80f31f",
+    "textColor": "#000"
+  },
+  // ...
+]
+```
+
+Fields:
+* `entry_type`: `Course` for lessons. There is also `Exercise`, documentation ***TODO***.
+* `id`: The ID of the entry. Seems to be unique for courses.
+* `title`: Self-explanatory.
+* `sql_date`: Unknown.
+* `start`: The time of the start. **Note**: Even though the datetime string includes the `Z` specifier, implying that the time is in UTC, it is actually in local (school) time.
+* `end`: See above.
+* `param_1`: Seems to be used for the room number.
+* `param_2`: Seems to be used for the period number. No idea what the weird spacing and hyphen are about.
+* `allDay`: Unknown. Seems to always be false.
+* `teacher_name_list`: The teacher's name.
+* `room_id`: Unknown.
+* `course_diary_id`: Unknown.
+* `period_id`: The period number.
+* `color`: The display color.
+* `textColor`: The text color. Seems to always be `"#000"`.
+**NOTE**: Only the `entry_type == 'Course'` fields are documented. Others ***TODO***.
