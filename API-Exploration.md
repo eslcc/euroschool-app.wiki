@@ -1,5 +1,7 @@
 This page shall document our exploration of the MySchool "API".
 
+Unless otherwise stated, all requests require the `Cookie: PHPSESSID=SESSION_ID` header.
+
 ## Login
 
 POST to `https://es.msm.io/` with the parameters
