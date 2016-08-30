@@ -2,6 +2,8 @@ This page shall document our exploration of the MySchool "API".
 
 Unless otherwise stated, all requests require the `Cookie: PHPSESSID=SESSION_ID` header.
 
+The server seems to accept both `multipart/form-data` and `application/x-www-form-urlencoded`.
+
 ## Login
 
 POST to `https://es.msm.io/` with the parameters
