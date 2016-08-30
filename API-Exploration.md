@@ -13,6 +13,10 @@ Response code will be either 302 with a `Location` of `./` on success or 302 wit
 
 Additionally, the `PHPSESSID` cookie will be set. This is the login session. This is important.
 
+## Logout
+
+GET `/login.php?m=1`.
+
 ## Account Info
 
 GET `/content/common/account_edit.php`. The response is HTML (*bleurgh*) that needs to be scraped for the following fields:
