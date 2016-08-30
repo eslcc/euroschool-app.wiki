@@ -63,6 +63,9 @@ The response is JSON in the format
 ```
 
 Fields:
+
+**NOTE**: Only the `entry_type == 'Course'` fields are documented. Others ***TODO***.
+
 * `entry_type`: `Course` for lessons. There is also `Exercise`, documentation ***TODO***.
 * `id`: The ID of the entry. Seems to be unique for courses.
 * `title`: Self-explanatory.
@@ -78,7 +81,6 @@ Fields:
 * `period_id`: The period number.
 * `color`: The display color.
 * `textColor`: The text color. Seems to always be `"#000"`.
-**NOTE**: Only the `entry_type == 'Course'` fields are documented. Others ***TODO***.
 
 ## Graded exercises
 
