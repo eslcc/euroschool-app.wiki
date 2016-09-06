@@ -1,0 +1,12 @@
+This page will document our exploration of the Moneweb "API".
+
+## Login
+
+1. GET `http://sodexo-ecole-europeenne.moneweb.lu/default.aspx`. There will be a number of hidden fields with names starting with `__`, for example `__VIEWSTATE`, `__EVENTARGUMENT`, `__EVENTTARGET` and `__LASTFOCUS`.
+
+2. POST to `http://sodexo-ecole-europeenne.moneweb.lu/default.aspx` (`Content-Type: application/x-www-form-urlencoded`) with all the aforementioned hidden fields, as well as:
+
+  * `login$ctl00$tbLogin`: the username
+  * `login$ctl00$tbPassword`: the password
+
+3. The result will be a 302 to `http://sodexo-ecole-europeenne.moneweb.lu/convive/` on success or a 200 on failure.
