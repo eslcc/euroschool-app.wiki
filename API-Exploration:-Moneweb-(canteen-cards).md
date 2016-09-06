@@ -18,3 +18,9 @@ POST to `http://sodexo-ecole-europeenne.moneweb.lu/Services/profil.asmx/GetProfi
 ```json
 {"d": "[encoded HTML gibberish]"}
 ```
+
+A regex to parse out the balance is 
+
+```regex
+([0-9]+,[0-9]{2})
+```
