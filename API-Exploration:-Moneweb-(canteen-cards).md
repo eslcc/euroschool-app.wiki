@@ -10,3 +10,11 @@ This page will document our exploration of the Moneweb "API".
   * `login$ctl00$tbPassword`: the password
 
 3. The result will be a 302 to `http://sodexo-ecole-europeenne.moneweb.lu/convive/` on success or a 200 on failure.
+
+## Account Balance
+
+POST to `http://sodexo-ecole-europeenne.moneweb.lu/Services/profil.asmx/GetProfil`. Response will be in the format
+
+```json
+{"d": "[encoded HTML gibberish]"}
+```
