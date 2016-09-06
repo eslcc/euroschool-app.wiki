@@ -22,5 +22,5 @@ POST to `http://sodexo-ecole-europeenne.moneweb.lu/Services/profil.asmx/GetProfi
 A regex to parse out the balance is 
 
 ```regex
-([0-9]+,[0-9]{2})
+([0-9]+,[0-9]{2}) €
 ```
