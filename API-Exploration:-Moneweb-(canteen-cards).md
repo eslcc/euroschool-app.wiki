@@ -13,7 +13,7 @@ This page will document our exploration of the Moneweb "API".
 
 ## Account Balance
 
-POST to `http://sodexo-ecole-europeenne.moneweb.lu/Services/profil.asmx/GetProfil`. Response will be in the format
+POST to `http://sodexo-ecole-europeenne.moneweb.lu/Services/profil.asmx/GetProfil` (`Content-Type: application/json`). *Don't forget the ASP.NET_SessionId header.* Response will be in the format
 
 ```json
 {"d": "[encoded HTML gibberish]"}
