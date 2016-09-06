@@ -2,7 +2,7 @@ This page will document our exploration of the Moneweb "API".
 
 ## Login
 
-1. GET `http://sodexo-ecole-europeenne.moneweb.lu/default.aspx`. There will be a number of hidden fields with names starting with `__`. At the time of writing these are `__VIEWSTATE`, `__EVENTARGUMENT`, `__EVENTTARGET`, `__LASTFOCUS`, `__EVENTVALIDATION` and `__VIEWSTATEGENERATOR`.
+1. GET `http://sodexo-ecole-europeenne.moneweb.lu/default.aspx`. There will be a number of hidden fields with names starting with `__` (two underscores). At the time of writing these are `__VIEWSTATE`, `__EVENTARGUMENT`, `__EVENTTARGET`, `__LASTFOCUS`, `__EVENTVALIDATION` and `__VIEWSTATEGENERATOR`.
 
 2. POST to `http://sodexo-ecole-europeenne.moneweb.lu/default.aspx` (`Content-Type: application/x-www-form-urlencoded`) with all the aforementioned hidden fields, as well as:
 
