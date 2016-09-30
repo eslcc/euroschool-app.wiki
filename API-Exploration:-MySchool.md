@@ -34,7 +34,7 @@ POST `/data/common_handler.php?action=Contact::AJAX_U_GetSchedule`.
 Parameters:
 
 * `inc_appointment`: No idea what it changes. Keep as `true`, just in case.
-* `user_id`: Doesn't change anything, can be omitted.
+* `user_id`: Doesn't change anything, however omitting it may break things.
 * `start`: The UNIX timestamp of the start of the period of timetable entries to be returned.
 * `end`: The UNIX timestamp of the end of the period of timetable entries to be returned.
 
