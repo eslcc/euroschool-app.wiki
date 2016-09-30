@@ -25,4 +25,4 @@ A regex to parse out the balance is
 ([0-9]+,[0-9]{2}) €
 ```
 
-**Note:** Be careful of locale. The string contains a comma, which may need to be converted to a full stop.
+**Note:** Be careful of locale. The decimal separator is a comma, which may need to be converted to a full stop.
