@@ -70,7 +70,7 @@ Fields:
 * `id`: The ID of the entry. Seems to be unique for courses.
 * `title`: Self-explanatory.
 * `sql_date`: Unknown.
-* `start`: The time of the start. **Note**: Even though the datetime string includes the `Z` specifier, implying that the time is in UTC, it is actually in local (school) time.
+* `start`: The time of the start. **Note**: Even though the datetime string includes the `Z` specifier, implying that the time is in UTC, it is actually in local (school) time. This can confuse parsers, so consider removing the `Z` before parsing the datetime.
 * `end`: See above.
 * `param_1`: Seems to be used for the room number.
 * `param_2`: Seems to be used for the period number. No idea what the weird spacing and hyphen are about.
