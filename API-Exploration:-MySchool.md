@@ -82,9 +82,9 @@ Fields:
 * `color`: The display color.
 * `textColor`: The text color. Seems to always be `"#000"`.
 
-## Graded exercises
+## Graded exercises: List
 
-**List**: See above. Response will be
+Request: see above. Response will be
 
 ```json
 {  
@@ -123,9 +123,12 @@ The fields are:
 * `color`: The display color.
 * `textColor`: The text color. Seems to always be `"#000"`.
 
-**Details**:
+## Graded exercises: Details
+
 1. GET `/content/common/calendar_for_students.php`.
+
 2. Parse out the user_id (regex: `<input.*id="user_id".*value="([0-9]+)"`)
+
 3. POST `/data/common_handler.php?action=AssignedExercise::AJAX_U_GetStudentExercise`. Include the `exercise_id` from above and the `user_id` from step 2. **Warning**: If you forget the `user_id`, you will be **INSTABANNED**!
 
 Response will be HTML (*bleurgh*), as follows:
