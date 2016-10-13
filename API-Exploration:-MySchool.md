@@ -64,9 +64,9 @@ The response is JSON in the format
 
 Fields:
 
-**NOTE**: Only the `entry_type == 'Course'` fields are documented. Others ***TODO***.
+**NOTE**: Only the `entry_type == 'Course'` fields are documented. Others see below..
 
-* `entry_type`: `Course` for lessons. There is also `Exercise`, documentation ***TODO***.
+* `entry_type`: `Course` for lessons. There is also `Exercise`, see below.
 * `id`: The ID of the entry. Seems to be unique for courses.
 * `title`: Self-explanatory.
 * `sql_date`: Unknown.
@@ -84,4 +84,101 @@ Fields:
 
 ## Graded exercises
 
-***TODO***
+**List**: See above. Response will be
+
+```json
+{  
+        "entry_type":"Exercise",
+        "id":"68156",
+        "title":"test long",
+        "sql_date":"2016-10-14 ",
+        "start":"2016-10-14T00:00:00Z",
+        "end":"2016-10-14T00:00:00Z",
+        "param_1":"Test \/ S5L3-FRC",
+        "param_2":"<a href=\"javascript:alert(68156\">asd<\/a>",
+        "allDay":true,
+        "teacher_name_list":"",
+        "room_id":"0",
+        "course_diary_id":"0",
+        "period_id":"",
+        "color":"#747AFC"
+    }
+```
+
+The fields are:
+
+* `entry_type`: `Exercise`.
+* `id`: The ID of the entry. Seems to be unique for exercises.
+* `title`: Self-explanatory.
+* `sql_date`: Unknown.
+* `start`: 00:00:00 on the day the exercise is due.
+* `end`: See above.
+* `param_1`: `${exercise_type$} / ${course}`
+* `param_2`: No idea. Seems to be some leftover testing code.
+* `allDay`: Unknown. Seems to always be true.
+* `teacher_name_list`: Seems to always be blank.
+* `room_id`: Unknown.
+* `course_diary_id`: Unknown.
+* `period_id`: Seems to always be blank.
+* `color`: The display color.
+* `textColor`: The text color. Seems to always be `"#000"`.
+
+**Details**:
+1. GET `/content/common/calendar_for_students.php`.
+2. Parse out the user_id (regex: `<input.*id="user_id".*value="([0-9]+)"`)
+3. POST `/data/common_handler.php?action=AssignedExercise::AJAX_U_GetStudentExercise`. Include the `exercise_id` from above and the `user_id` from step 2. **Warning**: If you forget the `user_id`, you will be **INSTABANNED**!
+
+Response will be HTML (*bleurgh*), as follows:
+
+```html
+<table cellpadding='4' cellspacing='0'><tbody>
+		<tr>
+			<td class="field_label">Course</td>
+			<td>&nbsp;</td>
+</tr>
+		<tr>
+			<td class="field_label">Short description</td>
+			<td>&nbsp;</td>
+</tr>
+		<tr>
+			<td class="field_label">Type</td>
+			<td>&nbsp;</td>
+</tr>
+		<tr>
+			<td class="field_label">Due date</td>
+			<td>&nbsp;</td>
+</tr>
+		<tr>
+			<td class="field_label">General comment</td>
+			<td>&nbsp;</td>
+</tr>
+		<tr>
+			<td colspan=2>&nbsp;</td>
+</tr>
+		<tr>
+			<td class="field_label">Student grade</td>
+			<td>/10</td>
+</tr>
+		<tr>
+			<td class="field_label">Status</td>
+			<td>No Grade</td>
+</tr>
+		<tr>
+			<td class="field_label">Supporting comment</td>
+			<td>&nbsp;</td>
+</tr>
+		<tr>
+			<td colspan=2>&nbsp;</td>
+</tr>
+		<tr>
+			<td class="th">Name</td>
+			<td class="th right">Comment</td>
+</tr>
+		<tr id='no_file_yet'>
+			<td colspan=2 class="center" style="font-style:italics">no registered files</td>
+</tr>
+</tbody>
+<tfoot>
+</tfoot>
+</table>
+```
