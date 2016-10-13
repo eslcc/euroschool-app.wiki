@@ -137,34 +137,34 @@ Response will be HTML (*bleurgh*), as follows:
 <table cellpadding='4' cellspacing='0'><tbody>
 		<tr>
 			<td class="field_label">Course</td>
-			<td>&nbsp;</td>
+			<td>S5L1-LVA</td>
 </tr>
 		<tr>
 			<td class="field_label">Short description</td>
-			<td>&nbsp;</td>
+			<td>Ausekļa dzeja</td>
 </tr>
 		<tr>
 			<td class="field_label">Type</td>
-			<td>&nbsp;</td>
+			<td>Homework</td>
 </tr>
 		<tr>
 			<td class="field_label">Due date</td>
-			<td>&nbsp;</td>
+			<td>05/10/2016</td>
 </tr>
 		<tr>
 			<td class="field_label">General comment</td>
-			<td>&nbsp;</td>
+			<td><p>Jāizlasa Ausekļa dzejoļi, jāsagatvo stāstījums par dzejas motīviem un tēliem.</p></td>
 </tr>
 		<tr>
 			<td colspan=2>&nbsp;</td>
 </tr>
 		<tr>
 			<td class="field_label">Student grade</td>
-			<td>/10</td>
+			<td>9/10</td>
 </tr>
 		<tr>
 			<td class="field_label">Status</td>
-			<td>No Grade</td>
+			<td>Graded</td>
 </tr>
 		<tr>
 			<td class="field_label">Supporting comment</td>
