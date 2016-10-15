@@ -185,3 +185,17 @@ Response will be HTML (*bleurgh*), as follows:
 </tfoot>
 </table>
 ```
+
+Selectors:
+
+| Item | Selector |
+| ---- | -------- |
+| Course | `tr:nth-child(1) > td:nth-child(2)` |
+| Short description | `tr:nth-child(2) > td:nth-child(2)` |
+| Type | `tr:nth-child(3) > td:nth-child(2)` |
+| Due date | `tr:nth-child(4) > td:nth-child(2)` |
+| General comment (**NB: can contain HTML**) | `tr:nth-child(5) > td:nth-child(2)` |
+| Grade | `tr:nth-child(7) > td:nth-child(2)` |
+| Status | `tr:nth-child(8) > td:nth-child(2)` |
+| Supporting comment (**NB: can contain HTML**) | `tr:nth-child(9) > td:nth-child(2)` |
+| Files | **TODO** |
