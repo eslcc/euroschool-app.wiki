@@ -21,7 +21,7 @@ The returned HTML (**bleurgh**) looks like:
 
 ```
 
-Describing how to parse it is too painful, so here's some JavaScript:
+Describing how to parse it is too painful (**bleeeeeeeurgh**), so here's some JavaScript:
 
 ```js
 const parse = html =>
