@@ -6,6 +6,8 @@ The server seems to accept both `multipart/form-data` and `application/x-www-for
 
 ## Login
 
+**OUT OF DATE since O365 introduction!**
+
 POST `https://es.msm.io/` with the parameters
 * `user_email`: the user's email
 * `user_password`: the user's password
